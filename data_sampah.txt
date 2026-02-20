@@ -1,0 +1,26 @@
+[
+  {
+    "Nama": "1",
+    "Jumlah": 2
+  },
+  {
+    "Nama": "botol kaca",
+    "Jumlah": 2
+  },
+  {
+    "Nama": "botol kaca",
+    "Jumlah": 5
+  },
+  {
+    "Nama": "koran",
+    "Jumlah": 6
+  },
+  {
+    "Nama": "botol plastik",
+    "Jumlah": 2
+  },
+  {
+    "Nama": "botol kaca",
+    "Jumlah": 8
+  }
+]
